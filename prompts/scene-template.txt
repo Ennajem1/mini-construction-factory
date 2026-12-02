@@ -1,0 +1,3 @@
+Scene {scene} of {total}. Single continuous shot, {duration} seconds, starting exactly from the reference image.
+Action: {action}
+{extra}Only the described miniature construction progress happens; keep the camera angle, site boundaries, scale and material palette identical to the reference image. Motion is slow, physically plausible and satisfying.
